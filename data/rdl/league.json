@@ -27,11 +27,6 @@
     "k_cap_ranked": 200.0,
     "t_inactivity": null
   },
-  "elo_model": {
-    "seat_effects": [32, 7, -20, -19],
-    "field_T": -265.0,
-    "normalize_scores": true
-  },
   "network": {
     "enabled": true
   }
