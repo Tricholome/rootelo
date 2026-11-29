@@ -246,7 +246,10 @@ def run_league_pipeline(league_config, all_leagues_list):
         raw_homelands = archives_raw_data[tag].get('homelands_snapshots', {})
         archive_homelands_clean = format_homelands_snapshots(raw_homelands, player_registry) if raw_homelands else {}
         raw_constellations = archives_raw_data[tag].get('homelands_constellations', {})
-        archive_constellations_clean = format_constellations(raw_constellations, player_registry) if raw_constellations else {}
+        archive_constellations_clean = (
+            format_constellations(raw_constellations, player_registry, homelands_cfg)
+            if raw_constellations else {}
+        )
 
         renderer.render_season_pages(
             tag=tag,
