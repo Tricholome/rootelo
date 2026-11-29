@@ -124,13 +124,13 @@ def _filter_partners(partners: list, max_partners: int = 30, min_partners: int =
     return filtered
 
 
-def format_constellations(constellations: dict, registry: PlayerRegistry, cfg: dict = None) -> dict:
+def format_constellations(constellations: dict, registry: PlayerRegistry, network_config: dict = None) -> dict:
     if not constellations or "players" not in constellations:
         return constellations
 
-    cfg = cfg or {}
-    max_partners = cfg.get("MAX_PARTNERS", 30)
-    min_partners = cfg.get("MIN_PARTNERS", 8)
+    net_cfg = network_config or {}
+    max_partners = net_cfg.get("max_partners", 30)
+    min_partners = net_cfg.get("min_partners", 8)
 
     players_meta = constellations["players"]
 
