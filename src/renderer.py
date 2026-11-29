@@ -406,7 +406,7 @@ class SiteRenderer:
             )
 
 
-def export_league_api(current_final_df, player_registry, reigning_champ, config, league_config):
+def export_league_api(current_final_df, player_registry, reigning_champ, config, league_config, meta):
     slug = league_config['slug']
     api_output_path = f"api/{slug}/elo.json"
     format_replace_chars = league_config.get('profile_format_replace_chars', False)
@@ -417,6 +417,8 @@ def export_league_api(current_final_df, player_registry, reigning_champ, config,
 
     api_data = {
         "updated_at": datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'),
+        "cutoff_date": meta.get('cutoff_date'),
+        "match_count": meta.get('match_count', 0),
         "players": {}
     }
 
