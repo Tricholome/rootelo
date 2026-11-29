@@ -107,6 +107,8 @@
       "same_tribe":  "#7B7D10",
       "other_tribe": "#B8681A",
       "unaligned":   "#4a5568"
-    }
+    },
+	"max_partners": 20,
+    "min_partners": 8
   }
 }

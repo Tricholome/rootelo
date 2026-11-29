@@ -108,6 +108,9 @@ def main():
         is_legacy=is_legacy,
         rebalance=True,
         serialize_dates=True,
+        elo_model=league_config.get('elo_model', {}),
+        qualification_config=league_config['qualification'],
+        cutoff_date=cutoff_date,
     )
 
     final_df = elo_result['final_df']
@@ -121,8 +124,7 @@ def main():
     relations_map = extract_relations(archive_matches_list, player_history)
 
     # --- 4. HOMELANDS NETWORK SIMULATION ---
-    homelands_snapshots = {}
-    homelands_constellations = {}
+    network_payload = {}
     try:
         from frog import run_homelands_simulation
         Logger.section("GENERATING HOMELANDS SNAPSHOTS")
@@ -132,11 +134,12 @@ def main():
         if os.path.exists(global_config_path):
             homelands_cfg["tribe_names"] = load_json(global_config_path).get("network", {}).get("tribe_names", [])
 
-        homelands_snapshots, homelands_constellations = run_homelands_simulation(
+        network_payload = run_homelands_simulation(
             archive_matches_list,
             custom_config=homelands_cfg,
-            season_id=season_tag
+            season_id=season_tag,
         )
+        homelands_snapshots = network_payload.get("snapshots", {})
         active = sorted(t for t, m in homelands_snapshots[max(homelands_snapshots)].items() if m) if homelands_snapshots else []
         active_str = f"{len(active)} active ({', '.join(active)})" if active else "0 active"
         Logger.success(f"Homelands simulation complete: {len(homelands_snapshots)} days — {active_str}")
@@ -166,12 +169,8 @@ def main():
     save_json(os.path.join(season_dir, "relations.json"), relations_map, indent=4)
     Logger.step(f"relations.json saved in {season_dir}.")
 
-    if homelands_snapshots or homelands_constellations:
-        network_payload = {
-            "snapshots": homelands_snapshots,
-            "constellations": homelands_constellations
-        }
-        save_json(os.path.join(season_dir, "network.json"), network_payload, indent=4)
+    if network_payload.get("snapshots") or network_payload.get("constellations"):
+        save_json(os.path.join(season_dir, "network.json"), network_payload, indent=None)
         Logger.step(f"network.json saved in {season_dir}.")
 
     metadata = {

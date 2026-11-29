@@ -74,8 +74,9 @@ def save_json(filepath, data, indent=2):
     parent = os.path.dirname(filepath)
     if parent:
         os.makedirs(parent, exist_ok=True)
+    separators = (",", ":") if indent is None else None
     with open(filepath, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=indent, ensure_ascii=False)
+        json.dump(data, f, indent=indent, separators=separators, ensure_ascii=False)
 
 
 def load_league_config(league_slug):

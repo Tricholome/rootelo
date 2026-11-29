@@ -108,24 +108,61 @@ def format_homelands_snapshots(snapshots: dict, registry: PlayerRegistry) -> dic
     return cleaned
 
 
-def format_constellations(constellations: dict, registry: PlayerRegistry) -> dict:
+def _filter_partners(partners: list, max_partners: int = 30, min_partners: int = 8) -> list:
+    if len(partners) <= max_partners:
+        return partners
+
+    min_games = 1
+    filtered = partners
+    while len(filtered) > max_partners:
+        next_filtered = [p for p in filtered if p[1] >= min_games + 1]
+        if len(next_filtered) < min_partners:
+            return filtered[:max_partners]
+        filtered = next_filtered
+        min_games += 1
+
+    return filtered
+
+
+def format_constellations(constellations: dict, registry: PlayerRegistry, network_config: dict = None) -> dict:
     if not constellations or "players" not in constellations:
         return constellations
+
+    net_cfg = network_config or {}
+    max_partners = net_cfg.get("max_partners", 30)
+    min_partners = net_cfg.get("min_partners", 8)
+
+    players_meta = constellations["players"]
+
+    if "pairs" in constellations:
+        raw_partners = {pid: [] for pid in players_meta}
+        for p1, p2, games in constellations["pairs"]:
+            if p1 in raw_partners:
+                raw_partners[p1].append((p2, games))
+            if p2 in raw_partners:
+                raw_partners[p2].append((p1, games))
+    else:
+        raw_partners = {
+            pid: p_data.get("partners", [])
+            for pid, p_data in players_meta.items()
+        }
+
     cleaned_players = {}
-    for pid, p_data in constellations["players"].items():
+    for pid, p_data in players_meta.items():
         clean_p = registry.get_clean_name(pid)
-        cleaned_partners = [
-            [registry.get_clean_name(partner_id), weight]
-            for partner_id, weight in p_data.get("partners", [])
-        ]
+        selected = _filter_partners(raw_partners.get(pid, []), max_partners, min_partners)
         cleaned_players[clean_p] = {
             "tribe": p_data.get("tribe"),
             "games": p_data.get("games"),
-            "partners": cleaned_partners
+            "partners": [
+                [registry.get_clean_name(partner_id), games]
+                for partner_id, games in selected
+            ],
         }
+
     return {
         "date": constellations.get("date"),
-        "players": cleaned_players
+        "players": cleaned_players,
     }
 
 

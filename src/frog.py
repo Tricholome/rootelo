@@ -1,4 +1,4 @@
-from collections import Counter, defaultdict
+from collections import Counter
 from datetime import date
 from itertools import combinations
 import math
@@ -20,7 +20,6 @@ DEFAULT_CONFIG = {
     "STICKINESS": 1.5,
     "MAX_DAILY_TRANSFERS": 3,
     "INACTIVITY_LIMIT_DAYS": 21,
-    "PARTNERS_SCALE_FACTOR": 2.5,
     "DECAY_RATE": 0.95,
     "NEW_MATCH_WEIGHT": 1.0,
     "MIN_EDGE_WEIGHT": 0.1,
@@ -288,55 +287,43 @@ def member_metrics(G: nx.Graph, roster: dict, tribe: str) -> list:
 
 
 def build_constellations(
-    roster: dict, player_games: Counter, shared: dict, latest_date: str, cfg: dict
+    roster: dict,
+    player_games: Counter,
+    shared: Counter,
+    edge_weights: Counter,
+    latest_date: str,
 ) -> dict:
-    alpha = cfg.get("PARTNERS_SCALE_FACTOR", 2.5)
-    players = {}
-
-    for p in sorted(player_games):
-        all_partners = sorted(shared[p].items(), key=lambda x: (-x[1], str(x[0])))
-        total_partners = len(all_partners)
-
-        if total_partners == 0:
-            players[p] = {
-                "tribe": roster.get(p, UNALIGNED),
-                "games": player_games[p],
-                "partners": [],
-            }
-            continue
-
-        min_target = max(10, math.floor(alpha * math.sqrt(total_partners)))
-        min_target = min(total_partners, min_target)
-
-        selected_min_games = 1
-        for mg in range(1, 10):
-            filtered = [partner for partner, games in all_partners if games >= mg]
-            if len(filtered) >= min_target:
-                selected_min_games = mg
-            else:
-                break
-
-        filtered_partners = [
-            [partner, games] for partner, games in all_partners if games >= selected_min_games
-        ]
-
-        players[p] = {
+    players = {
+        p: {
             "tribe": roster.get(p, UNALIGNED),
             "games": player_games[p],
-            "partners": filtered_partners,
         }
-    return {"date": latest_date, "players": players}
+        for p in sorted(player_games)
+    }
+    pairs = [
+        [p1, p2, games]
+        for (p1, p2), games in sorted(
+            shared.items(),
+            key=lambda item: (-item[1], -edge_weights.get(item[0], 0.0), item[0]),
+        )
+    ]
+    return {
+        "date": latest_date,
+        "players": players,
+        "pairs": pairs,
+    }
 
 
 def run_homelands_simulation(
     matches: list, custom_config: dict = None, season_id: str = "default"
-) -> tuple[dict, dict]:
+) -> dict:
+    empty = {"snapshots": {}, "constellations": {}}
     if matches is None:
-        return {}, {}
+        return empty
     if hasattr(matches, "empty") and matches.empty:
-        return {}, {}
+        return empty
     if not hasattr(matches, "empty") and not matches:
-        return {}, {}
+        return empty
 
     cfg = DEFAULT_CONFIG.copy()
     if custom_config:
@@ -360,7 +347,7 @@ def run_homelands_simulation(
             matches_by_date.setdefault(date_str, []).append(players)
 
     if not matches_by_date or not tribe_names_pool:
-        return {}, {}
+        return empty
 
     sorted_dates = sorted(matches_by_date)
 
@@ -368,7 +355,7 @@ def run_homelands_simulation(
     rng.shuffle(tribe_names_pool)
 
     edge_weights = Counter()
-    shared = defaultdict(Counter)
+    shared = Counter()
     player_games = Counter()
     last_active = {}
     roster = {}
@@ -388,8 +375,7 @@ def run_homelands_simulation(
                 roster.setdefault(p, UNALIGNED)
             for p1, p2 in combinations(sorted(set(players)), 2):
                 edge_weights[(p1, p2)] += cfg["NEW_MATCH_WEIGHT"]
-                shared[p1][p2] += 1
-                shared[p2][p1] += 1
+                shared[(p1, p2)] += 1
 
         min_games = min_games_required(
             player_games, cfg["MIN_GAMES_FLOOR"], cfg["DYNAMIC_RATIO"]
@@ -433,5 +419,10 @@ def run_homelands_simulation(
             for t in sorted(active_today)
         }
 
-    constellations = build_constellations(roster, player_games, shared, sorted_dates[-1], cfg)
-    return snapshots, constellations
+    constellations = build_constellations(
+        roster, player_games, shared, edge_weights, sorted_dates[-1]
+    )
+    return {
+        "snapshots": snapshots,
+        "constellations": constellations,
+    }

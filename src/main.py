@@ -182,21 +182,24 @@ def run_league_pipeline(league_config, all_leagues_list):
     homelands_snapshots = {}
     homelands_constellations = {}
 
+    network_config = config.get("network", {})
     homelands_cfg = league_config.get("network", {}).copy()
     homelands_enabled = bool(homelands_cfg.get("enabled", False))
 
     if not homelands_enabled:
         Logger.info(f"Homelands simulation disabled for league '{slug}'. Skipping.")
     else:
-        homelands_cfg["tribe_names"] = config.get("network", {}).get("tribe_names", [])
+        homelands_cfg["tribe_names"] = network_config.get("tribe_names", [])
         try:
-            raw_snapshots, raw_constellations = run_homelands_simulation(
+            raw_network = run_homelands_simulation(
                 match_history_data,
                 custom_config=homelands_cfg,
-                season_id=current_season_tag
+                season_id=current_season_tag,
             )
-            homelands_snapshots = format_homelands_snapshots(raw_snapshots, player_registry)
-            homelands_constellations = format_constellations(raw_constellations, player_registry)
+            homelands_snapshots = format_homelands_snapshots(raw_network["snapshots"], player_registry)
+            homelands_constellations = format_constellations(
+                raw_network["constellations"], player_registry, network_config
+            )
             active = sorted(t for t, m in homelands_snapshots[max(homelands_snapshots)].items() if m) if homelands_snapshots else []
             active_str = f"{len(active)} active ({', '.join(active)})" if active else "0 active"
             Logger.success(f"Homelands simulation complete: {len(homelands_snapshots)} days — {active_str}")
@@ -244,7 +247,10 @@ def run_league_pipeline(league_config, all_leagues_list):
         raw_homelands = archives_raw_data[tag].get('homelands_snapshots', {})
         archive_homelands_clean = format_homelands_snapshots(raw_homelands, player_registry) if raw_homelands else {}
         raw_constellations = archives_raw_data[tag].get('homelands_constellations', {})
-        archive_constellations_clean = format_constellations(raw_constellations, player_registry) if raw_constellations else {}
+        archive_constellations_clean = (
+            format_constellations(raw_constellations, player_registry, network_config)
+            if raw_constellations else {}
+        )
 
         renderer.render_season_pages(
             tag=tag,
