@@ -264,7 +264,7 @@ def run_league_pipeline(league_config, all_leagues_list):
 
     # --- 6. REST JSON API EXPORT ---
     Logger.section("6. REST JSON API EXPORT")
-    export_league_api(current_final_df, player_registry, reigning_champ, config, league_config)
+    export_league_api(current_final_df, player_registry, reigning_champ, config, league_config, current_meta)
 
     elapsed = time.time() - start_time
     Logger.header(f"PIPELINE {slug.upper()} FINISHED IN {elapsed:.2f}s")
