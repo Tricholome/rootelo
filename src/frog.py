@@ -369,6 +369,10 @@ def run_homelands_simulation(
             edge_weights[pair] *= cfg["DECAY_RATE"]
 
         for players in matches_by_date[d]:
+            for p in players:
+                player_games[p] += 1
+                last_active[p] = d
+                roster.setdefault(p, UNALIGNED)
             for p1, p2 in combinations(sorted(set(players)), 2):
                 edge_weights[(p1, p2)] += cfg["NEW_MATCH_WEIGHT"]
                 shared[(p1, p2)] += 1
