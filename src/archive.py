@@ -108,6 +108,9 @@ def main():
         is_legacy=is_legacy,
         rebalance=True,
         serialize_dates=True,
+        elo_model=league_config.get('elo_model', {}),
+        qualification_config=league_config['qualification'],
+        cutoff_date=cutoff_date,
     )
 
     final_df = elo_result['final_df']
