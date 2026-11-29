@@ -20,11 +20,11 @@
     "rank_squirrels": false
   },
   "k_factor": {
-    "k_floor": 20.1,
-    "k_start": 115.0,
-    "exp_decay": 41.0,
-    "k_cap_new": 200.0,
-    "k_cap_ranked": 200.0,
+    "k_floor": 20.0,
+    "k_start": 100.0,
+    "exp_decay": 10.0,
+    "k_cap_new": 75.0,
+    "k_cap_ranked": 50.0,
     "t_inactivity": null
   },
   "network": {
