@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-02 00:27 UTC",
-  "cutoff_date": "2026-12-01",
-  "match_count": 277,
+  "updated_at": "2026-12-03 00:27 UTC",
+  "cutoff_date": "2026-12-02",
+  "match_count": 278,
   "players": {
     "bw": {
       "player_id": "326",
-      "elo": 1428,
+      "elo": 1415,
       "rank": 1,
       "tier": "fox",
       "bg_color": "#E55555",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/fox.webp",
-      "games": 59,
+      "games": 60,
       "wins": 31.0,
-      "win_rate": "52.5%"
+      "win_rate": "51.7%"
     },
     "wyvernelement": {
       "player_id": "956",
@@ -278,17 +278,6 @@
       "wins": 2.0,
       "win_rate": "50.0%"
     },
-    "trippingrannys": {
-      "player_id": "311",
-      "elo": 1241,
-      "rank": 18,
-      "tier": "mouse",
-      "bg_color": "#F49E52",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
-      "games": 17,
-      "wins": 5.0,
-      "win_rate": "29.4%"
-    },
     "icedryst": {
       "player_id": "560",
       "elo": 1239,
@@ -314,13 +303,24 @@
     "scotchbonnet11": {
       "player_id": "2755",
       "elo": 1237,
-      "rank": 19,
+      "rank": 18,
       "tier": "mouse",
       "bg_color": "#F49E52",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
       "games": 16,
       "wins": 5.0,
       "win_rate": "31.2%"
+    },
+    "trippingrannys": {
+      "player_id": "311",
+      "elo": 1235,
+      "rank": 19,
+      "tier": "mouse",
+      "bg_color": "#F49E52",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
+      "games": 18,
+      "wins": 5.0,
+      "win_rate": "27.8%"
     },
     "victorvee": {
       "player_id": "2757",
@@ -365,6 +365,17 @@
       "games": 6,
       "wins": 2.0,
       "win_rate": "33.3%"
+    },
+    "mes10": {
+      "player_id": "2563",
+      "elo": 1229,
+      "rank": "-",
+      "tier": "unassigned",
+      "bg_color": null,
+      "icon_url": null,
+      "games": 7,
+      "wins": 2.0,
+      "win_rate": "28.6%"
     },
     "dekiru": {
       "player_id": "1217",
@@ -674,17 +685,6 @@
       "wins": 3.0,
       "win_rate": "20.0%"
     },
-    "led_slash": {
-      "player_id": "1542",
-      "elo": 1190,
-      "rank": "-",
-      "tier": "unassigned",
-      "bg_color": null,
-      "icon_url": null,
-      "games": 1,
-      "wins": 0.0,
-      "win_rate": "0.0%"
-    },
     "stockbot": {
       "player_id": "2936",
       "elo": 1190,
@@ -695,17 +695,6 @@
       "games": 5,
       "wins": 1.0,
       "win_rate": "20.0%"
-    },
-    "mes10": {
-      "player_id": "2563",
-      "elo": 1190,
-      "rank": "-",
-      "tier": "unassigned",
-      "bg_color": null,
-      "icon_url": null,
-      "games": 6,
-      "wins": 1.0,
-      "win_rate": "16.7%"
     },
     "aaron_dangerman": {
       "player_id": "2169",
@@ -718,8 +707,8 @@
       "wins": 1.0,
       "win_rate": "20.0%"
     },
-    "saisanthand": {
-      "player_id": "3540",
+    "happy4320": {
+      "player_id": "3878",
       "elo": 1190,
       "rank": "-",
       "tier": "unassigned",
@@ -729,8 +718,8 @@
       "wins": 0.0,
       "win_rate": "0.0%"
     },
-    "happy4320": {
-      "player_id": "3878",
+    "saisanthand": {
+      "player_id": "3540",
       "elo": 1190,
       "rank": "-",
       "tier": "unassigned",
@@ -882,6 +871,17 @@
       "games": 11,
       "wins": 2.0,
       "win_rate": "18.2%"
+    },
+    "led_slash": {
+      "player_id": "1542",
+      "elo": 1184,
+      "rank": "-",
+      "tier": "unassigned",
+      "bg_color": null,
+      "icon_url": null,
+      "games": 2,
+      "wins": 0.0,
+      "win_rate": "0.0%"
     },
     "canyon": {
       "player_id": "3755",
