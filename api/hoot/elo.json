@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04 00:27 UTC",
-  "cutoff_date": "2026-12-03",
-  "match_count": 278,
+  "updated_at": "2026-12-05 00:27 UTC",
+  "cutoff_date": "2026-12-04",
+  "match_count": 279,
   "players": {
     "bw": {
       "player_id": "326",
@@ -16,14 +16,14 @@
     },
     "wyvernelement": {
       "player_id": "956",
-      "elo": 1365,
+      "elo": 1347,
       "rank": 2,
       "tier": "rabbit",
       "bg_color": "#F2C14E",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
-      "games": 12,
+      "games": 13,
       "wins": 7.0,
-      "win_rate": "58.3%"
+      "win_rate": "53.8%"
     },
     "uwtron": {
       "player_id": "1629",
@@ -344,17 +344,6 @@
       "wins": 4.0,
       "win_rate": "30.8%"
     },
-    "pokerface126_11986": {
-      "player_id": "2769",
-      "elo": 1233,
-      "rank": 22,
-      "tier": "mouse",
-      "bg_color": "#F49E52",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
-      "games": 25,
-      "wins": 8.0,
-      "win_rate": "32.0%"
-    },
     "bendn": {
       "player_id": "3496",
       "elo": 1230,
@@ -398,6 +387,17 @@
       "games": 6,
       "wins": 2.0,
       "win_rate": "33.3%"
+    },
+    "pokerface126_11986": {
+      "player_id": "2769",
+      "elo": 1226,
+      "rank": 22,
+      "tier": "mouse",
+      "bg_color": "#F49E52",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
+      "games": 26,
+      "wins": 8.0,
+      "win_rate": "30.8%"
     },
     "sugie": {
       "player_id": "3638",
@@ -541,6 +541,17 @@
       "games": 4,
       "wins": 1.0,
       "win_rate": "25.0%"
+    },
+    "stephkuriboh": {
+      "player_id": "343",
+      "elo": 1204,
+      "rank": "-",
+      "tier": "unassigned",
+      "bg_color": null,
+      "icon_url": null,
+      "games": 5,
+      "wins": 1.0,
+      "win_rate": "20.0%"
     },
     "darkwonderer": {
       "player_id": "2325",
@@ -707,8 +718,8 @@
       "wins": 1.0,
       "win_rate": "20.0%"
     },
-    "happy4320": {
-      "player_id": "3878",
+    "saisanthand": {
+      "player_id": "3540",
       "elo": 1190,
       "rank": "-",
       "tier": "unassigned",
@@ -718,8 +729,8 @@
       "wins": 0.0,
       "win_rate": "0.0%"
     },
-    "saisanthand": {
-      "player_id": "3540",
+    "happy4320": {
+      "player_id": "3878",
       "elo": 1190,
       "rank": "-",
       "tier": "unassigned",
@@ -1367,17 +1378,6 @@
       "wins": 0.0,
       "win_rate": "0.0%"
     },
-    "stephkuriboh": {
-      "player_id": "343",
-      "elo": 1162,
-      "rank": "-",
-      "tier": "unassigned",
-      "bg_color": null,
-      "icon_url": null,
-      "games": 4,
-      "wins": 0.0,
-      "win_rate": "0.0%"
-    },
     "rabbitwarlord": {
       "player_id": "349",
       "elo": 1161,
@@ -1587,17 +1587,6 @@
       "wins": 0.0,
       "win_rate": "0.0%"
     },
-    "riverman": {
-      "player_id": "1295",
-      "elo": 1121,
-      "rank": "-",
-      "tier": "unassigned",
-      "bg_color": null,
-      "icon_url": null,
-      "games": 9,
-      "wins": 0.0,
-      "win_rate": "0.0%"
-    },
     "starhardfishrinse": {
       "player_id": "645",
       "elo": 1118,
@@ -1609,10 +1598,21 @@
       "wins": 0.0,
       "win_rate": "0.0%"
     },
+    "riverman": {
+      "player_id": "1295",
+      "elo": 1115,
+      "rank": 38,
+      "tier": "squirrel",
+      "bg_color": "#94C160",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/squirrel.webp",
+      "games": 10,
+      "wins": 0.0,
+      "win_rate": "0.0%"
+    },
     "mentalmendel": {
       "player_id": "2519",
       "elo": 1113,
-      "rank": 38,
+      "rank": 39,
       "tier": "squirrel",
       "bg_color": "#94C160",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/squirrel.webp",
