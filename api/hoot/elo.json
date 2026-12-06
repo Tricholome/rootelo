@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05 00:27 UTC",
-  "cutoff_date": "2026-12-04",
-  "match_count": 279,
+  "updated_at": "2026-12-06 00:27 UTC",
+  "cutoff_date": "2026-12-05",
+  "match_count": 280,
   "players": {
     "bw": {
       "player_id": "326",
@@ -14,27 +14,27 @@
       "wins": 31.0,
       "win_rate": "51.7%"
     },
+    "uwtron": {
+      "player_id": "1629",
+      "elo": 1362,
+      "rank": 2,
+      "tier": "rabbit",
+      "bg_color": "#F2C14E",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
+      "games": 25,
+      "wins": 13.0,
+      "win_rate": "52.0%"
+    },
     "wyvernelement": {
       "player_id": "956",
       "elo": 1347,
-      "rank": 2,
+      "rank": 3,
       "tier": "rabbit",
       "bg_color": "#F2C14E",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
       "games": 13,
       "wins": 7.0,
       "win_rate": "53.8%"
-    },
-    "uwtron": {
-      "player_id": "1629",
-      "elo": 1343,
-      "rank": 3,
-      "tier": "rabbit",
-      "bg_color": "#F2C14E",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
-      "games": 24,
-      "wins": 12.0,
-      "win_rate": "50.0%"
     },
     "jazmorow": {
       "player_id": "3530",
@@ -91,17 +91,6 @@
       "wins": 8.0,
       "win_rate": "47.1%"
     },
-    "chicken_x": {
-      "player_id": "2398",
-      "elo": 1300,
-      "rank": 8,
-      "tier": "rabbit",
-      "bg_color": "#F2C14E",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
-      "games": 17,
-      "wins": 7.0,
-      "win_rate": "41.2%"
-    },
     "supersupersupportivesupporter": {
       "player_id": "3534",
       "elo": 1299,
@@ -116,13 +105,24 @@
     "meryn": {
       "player_id": "325",
       "elo": 1297,
-      "rank": 9,
+      "rank": 8,
       "tier": "mouse",
       "bg_color": "#F49E52",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
       "games": 13,
       "wins": 6.0,
       "win_rate": "46.2%"
+    },
+    "chicken_x": {
+      "player_id": "2398",
+      "elo": 1291,
+      "rank": 9,
+      "tier": "mouse",
+      "bg_color": "#F49E52",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
+      "games": 18,
+      "wins": 7.0,
+      "win_rate": "38.9%"
     },
     "xinoehp512": {
       "player_id": "2408",
@@ -146,17 +146,6 @@
       "wins": 3.0,
       "win_rate": "60.0%"
     },
-    "commanderasn": {
-      "player_id": "2407",
-      "elo": 1277,
-      "rank": 10,
-      "tier": "mouse",
-      "bg_color": "#F49E52",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
-      "games": 13,
-      "wins": 5.0,
-      "win_rate": "38.5%"
-    },
     "gcoyote": {
       "player_id": "44",
       "elo": 1273,
@@ -167,6 +156,17 @@
       "games": 6,
       "wins": 3.0,
       "win_rate": "50.0%"
+    },
+    "commanderasn": {
+      "player_id": "2407",
+      "elo": 1269,
+      "rank": 10,
+      "tier": "mouse",
+      "bg_color": "#F49E52",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
+      "games": 14,
+      "wins": 5.0,
+      "win_rate": "35.7%"
     },
     "nadav253_57576": {
       "player_id": "317",
@@ -300,21 +300,10 @@
       "wins": 1.0,
       "win_rate": "100.0%"
     },
-    "scotchbonnet11": {
-      "player_id": "2755",
-      "elo": 1237,
-      "rank": 18,
-      "tier": "mouse",
-      "bg_color": "#F49E52",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
-      "games": 16,
-      "wins": 5.0,
-      "win_rate": "31.2%"
-    },
     "trippingrannys": {
       "player_id": "311",
       "elo": 1235,
-      "rank": 19,
+      "rank": 18,
       "tier": "mouse",
       "bg_color": "#F49E52",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
@@ -325,7 +314,7 @@
     "victorvee": {
       "player_id": "2757",
       "elo": 1234,
-      "rank": 20,
+      "rank": 19,
       "tier": "mouse",
       "bg_color": "#F49E52",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
@@ -336,7 +325,7 @@
     "zaandaa": {
       "player_id": "1163",
       "elo": 1234,
-      "rank": 21,
+      "rank": 20,
       "tier": "mouse",
       "bg_color": "#F49E52",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
@@ -354,6 +343,17 @@
       "games": 6,
       "wins": 2.0,
       "win_rate": "33.3%"
+    },
+    "scotchbonnet11": {
+      "player_id": "2755",
+      "elo": 1230,
+      "rank": 21,
+      "tier": "mouse",
+      "bg_color": "#F49E52",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
+      "games": 17,
+      "wins": 5.0,
+      "win_rate": "29.4%"
     },
     "mes10": {
       "player_id": "2563",
