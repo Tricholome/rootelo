@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 00:27 UTC",
-  "cutoff_date": "2026-12-06",
+  "updated_at": "2026-12-08 00:27 UTC",
+  "cutoff_date": "2026-12-07",
   "match_count": 284,
   "players": {
     "bw": {
@@ -256,20 +256,9 @@
       "wins": 6.0,
       "win_rate": "33.3%"
     },
-    "lazarus210": {
-      "player_id": "1158",
-      "elo": 1247,
-      "rank": "-",
-      "tier": "unassigned",
-      "bg_color": null,
-      "icon_url": null,
-      "games": 4,
-      "wins": 2.0,
-      "win_rate": "50.0%"
-    },
     "sugie": {
       "player_id": "3638",
-      "elo": 1241,
+      "elo": 1242,
       "rank": "-",
       "tier": "unassigned",
       "bg_color": null,
@@ -280,7 +269,7 @@
     },
     "yakub08698": {
       "player_id": "3951",
-      "elo": 1239,
+      "elo": 1240,
       "rank": "-",
       "tier": "unassigned",
       "bg_color": null,
@@ -354,6 +343,17 @@
       "games": 13,
       "wins": 4.0,
       "win_rate": "30.8%"
+    },
+    "lazarus1": {
+      "player_id": "3684",
+      "elo": 1233,
+      "rank": "-",
+      "tier": "unassigned",
+      "bg_color": null,
+      "icon_url": null,
+      "games": 5,
+      "wins": 2.0,
+      "win_rate": "40.0%"
     },
     "bendn": {
       "player_id": "3496",
@@ -819,17 +819,6 @@
     },
     "tentacultist": {
       "player_id": "2928",
-      "elo": 1189,
-      "rank": "-",
-      "tier": "unassigned",
-      "bg_color": null,
-      "icon_url": null,
-      "games": 1,
-      "wins": 0.0,
-      "win_rate": "0.0%"
-    },
-    "lazarus1": {
-      "player_id": "3684",
       "elo": 1189,
       "rank": "-",
       "tier": "unassigned",
