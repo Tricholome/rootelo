@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20 00:27 UTC",
-  "cutoff_date": "2026-12-19",
-  "match_count": 300,
+  "updated_at": "2026-12-21 00:27 UTC",
+  "cutoff_date": "2026-12-20",
+  "match_count": 301,
   "players": {
     "bw": {
       "player_id": "326",
@@ -58,10 +58,21 @@
       "wins": 9.0,
       "win_rate": "50.0%"
     },
+    "schkitz": {
+      "player_id": "2047",
+      "elo": 1321,
+      "rank": 5,
+      "tier": "rabbit",
+      "bg_color": "#F2C14E",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
+      "games": 14,
+      "wins": 7.0,
+      "win_rate": "50.0%"
+    },
     "lylethebrick-1438": {
       "player_id": "3244",
       "elo": 1308,
-      "rank": 5,
+      "rank": 6,
       "tier": "rabbit",
       "bg_color": "#F2C14E",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
@@ -72,24 +83,13 @@
     "talleyrand19": {
       "player_id": "134",
       "elo": 1304,
-      "rank": 6,
+      "rank": 7,
       "tier": "rabbit",
       "bg_color": "#F2C14E",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
       "games": 14,
       "wins": 6.0,
       "win_rate": "42.9%"
-    },
-    "schkitz": {
-      "player_id": "2047",
-      "elo": 1299,
-      "rank": 7,
-      "tier": "mouse",
-      "bg_color": "#F49E52",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
-      "games": 13,
-      "wins": 6.0,
-      "win_rate": "46.2%"
     },
     "supersupersupportivesupporter": {
       "player_id": "3534",
@@ -289,17 +289,6 @@
       "wins": 6.0,
       "win_rate": "37.5%"
     },
-    "darthpuniceus": {
-      "player_id": "140",
-      "elo": 1247,
-      "rank": 20,
-      "tier": "mouse",
-      "bg_color": "#F49E52",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
-      "games": 16,
-      "wins": 5.0,
-      "win_rate": "31.2%"
-    },
     "icedryst": {
       "player_id": "560",
       "elo": 1239,
@@ -321,6 +310,17 @@
       "games": 1,
       "wins": 1.0,
       "win_rate": "100.0%"
+    },
+    "darthpuniceus": {
+      "player_id": "140",
+      "elo": 1239,
+      "rank": 20,
+      "tier": "mouse",
+      "bg_color": "#F49E52",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
+      "games": 17,
+      "wins": 5.0,
+      "win_rate": "29.4%"
     },
     "gregoola": {
       "player_id": "128",
@@ -575,17 +575,6 @@
       "wins": 1.0,
       "win_rate": "25.0%"
     },
-    "pokerface126_11986": {
-      "player_id": "2769",
-      "elo": 1201,
-      "rank": 28,
-      "tier": "mouse",
-      "bg_color": "#F49E52",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
-      "games": 31,
-      "wins": 8.0,
-      "win_rate": "25.8%"
-    },
     "chefboyardee8120": {
       "player_id": "3011",
       "elo": 1200,
@@ -611,7 +600,7 @@
     "lumpyprol": {
       "player_id": "224",
       "elo": 1199,
-      "rank": 29,
+      "rank": 28,
       "tier": "squirrel",
       "bg_color": "#94C160",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/squirrel.webp",
@@ -628,6 +617,17 @@
       "icon_url": null,
       "games": 4,
       "wins": 1.0,
+      "win_rate": "25.0%"
+    },
+    "pokerface126_11986": {
+      "player_id": "2769",
+      "elo": 1196,
+      "rank": 29,
+      "tier": "squirrel",
+      "bg_color": "#94C160",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/squirrel.webp",
+      "games": 32,
+      "wins": 8.0,
       "win_rate": "25.0%"
     },
     "mcauthor": {
@@ -993,17 +993,6 @@
       "wins": 2.0,
       "win_rate": "14.3%"
     },
-    "led_slash": {
-      "player_id": "1542",
-      "elo": 1174,
-      "rank": "-",
-      "tier": "unassigned",
-      "bg_color": null,
-      "icon_url": null,
-      "games": 3,
-      "wins": 0.0,
-      "win_rate": "0.0%"
-    },
     "nvt2508_78037": {
       "player_id": "1937",
       "elo": 1173,
@@ -1243,6 +1232,17 @@
       "bg_color": null,
       "icon_url": null,
       "games": 3,
+      "wins": 0.0,
+      "win_rate": "0.0%"
+    },
+    "led_slash": {
+      "player_id": "1542",
+      "elo": 1166,
+      "rank": "-",
+      "tier": "unassigned",
+      "bg_color": null,
+      "icon_url": null,
+      "games": 4,
       "wins": 0.0,
       "win_rate": "0.0%"
     },
