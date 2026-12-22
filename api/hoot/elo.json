@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-21 00:27 UTC",
-  "cutoff_date": "2026-12-20",
-  "match_count": 301,
+  "updated_at": "2026-12-22 00:27 UTC",
+  "cutoff_date": "2026-12-21",
+  "match_count": 302,
   "players": {
     "bw": {
       "player_id": "326",
-      "elo": 1420,
+      "elo": 1410,
       "rank": 1,
       "tier": "fox",
       "bg_color": "#E55555",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/fox.webp",
-      "games": 64,
+      "games": 65,
       "wins": 33.0,
-      "win_rate": "51.6%"
+      "win_rate": "50.8%"
     },
     "wyvernelement": {
       "player_id": "956",
-      "elo": 1347,
+      "elo": 1375,
       "rank": 2,
       "tier": "rabbit",
       "bg_color": "#F2C14E",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
-      "games": 13,
-      "wins": 7.0,
-      "win_rate": "53.8%"
+      "games": 14,
+      "wins": 8.0,
+      "win_rate": "57.1%"
     },
     "jazmorow": {
       "player_id": "3530",
@@ -49,14 +49,14 @@
     },
     "slaith": {
       "player_id": "1320",
-      "elo": 1331,
+      "elo": 1324,
       "rank": 4,
       "tier": "rabbit",
       "bg_color": "#F2C14E",
       "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
-      "games": 18,
+      "games": 19,
       "wins": 9.0,
-      "win_rate": "50.0%"
+      "win_rate": "47.4%"
     },
     "schkitz": {
       "player_id": "2047",
@@ -80,17 +80,6 @@
       "wins": 8.0,
       "win_rate": "47.1%"
     },
-    "talleyrand19": {
-      "player_id": "134",
-      "elo": 1304,
-      "rank": 7,
-      "tier": "rabbit",
-      "bg_color": "#F2C14E",
-      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/rabbit.webp",
-      "games": 14,
-      "wins": 6.0,
-      "win_rate": "42.9%"
-    },
     "supersupersupportivesupporter": {
       "player_id": "3534",
       "elo": 1299,
@@ -101,6 +90,17 @@
       "games": 4,
       "wins": 3.0,
       "win_rate": "75.0%"
+    },
+    "talleyrand19": {
+      "player_id": "134",
+      "elo": 1298,
+      "rank": 7,
+      "tier": "mouse",
+      "bg_color": "#F49E52",
+      "icon_url": "https://tricholome.github.io/rootelo/assets/icons/mouse.webp",
+      "games": 15,
+      "wins": 6.0,
+      "win_rate": "40.0%"
     },
     "meryn": {
       "player_id": "325",
